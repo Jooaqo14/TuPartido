@@ -3,18 +3,18 @@
   "sport_date": "2026-11-12",
   "timezone": "America/Argentina/Mendoza",
   "day_cutoff": "06:00",
-  "generated_at": "2026-12-06T18:25:24.934-03:00",
+  "generated_at": "2026-12-06T18:42:28.450-03:00",
   "journeys": [
     {
       "journey_id": "DV-FUT-C01-20261112",
       "court_number": 1,
       "publication_status": "public",
-      "published_at": "2026-12-05T18:26:43.858-03:00",
+      "published_at": "2026-12-06T18:33:32.739-03:00",
       "active": {
-        "video_version": 3,
-        "manifest": "manifests/DV-FUT-C01-20261112/v3.json",
-        "manifest_sha256": "57e64ff722485627dc5d8ef49d67f14a35a44016dafbc393fc1e50ece22707fa",
-        "youtube_video_id": "SvQtOdMAO5k"
+        "video_version": 4,
+        "manifest": "manifests/DV-FUT-C01-20261112/v4.json",
+        "manifest_sha256": "db63ad80bcafaaf0f4c8b6542a736ea89be4901991ff7e290c0595e28905cf13",
+        "youtube_video_id": "quSlAAZFmqQ"
       }
     },
     {
@@ -33,12 +33,12 @@
       "journey_id": "DV-FUT-C03-20261112",
       "court_number": 3,
       "publication_status": "public",
-      "published_at": "2026-12-05T18:33:46.338-03:00",
+      "published_at": "2026-12-06T18:37:02.960-03:00",
       "active": {
-        "video_version": 3,
-        "manifest": "manifests/DV-FUT-C03-20261112/v3.json",
-        "manifest_sha256": "465a849df5621359dc3bbde69cffcf678c53d1c216d13e2074497178f1dfdf8b",
-        "youtube_video_id": "i7aXllTZ_WQ"
+        "video_version": 4,
+        "manifest": "manifests/DV-FUT-C03-20261112/v4.json",
+        "manifest_sha256": "640d9a2291361909036e798578aa332e845cc8539fd4cc4527388bbe66a4bb4d",
+        "youtube_video_id": "JuFbUxkuDAQ"
       }
     }
   ]
