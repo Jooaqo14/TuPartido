@@ -3,7 +3,7 @@
   "sport_date": "2026-11-26",
   "timezone": "America/Argentina/Mendoza",
   "day_cutoff": "06:00",
-  "generated_at": "2026-12-06T19:55:14.754-03:00",
+  "generated_at": "2026-12-06T20:06:15.824-03:00",
   "journeys": [
     {
       "journey_id": "DV-FUT-C01-20261126",
@@ -33,12 +33,12 @@
       "journey_id": "DV-FUT-C03-20261126",
       "court_number": 3,
       "publication_status": "public",
-      "published_at": "2026-12-06T18:52:43.666-03:00",
+      "published_at": "2026-12-06T20:06:15.795-03:00",
       "active": {
-        "video_version": 3,
-        "manifest": "manifests/DV-FUT-C03-20261126/v3.json",
-        "manifest_sha256": "e18574e9c8f19f3223745935d731eb44dc6ba02f23086c8ffb346848b99f9a85",
-        "youtube_video_id": "_AExv9V2jvw"
+        "video_version": 4,
+        "manifest": "manifests/DV-FUT-C03-20261126/v4.json",
+        "manifest_sha256": "ae5cc92db1a9083de0e5734f53ade857be2cf4991e0d3f9e49960ffc8cb6a8ea",
+        "youtube_video_id": "sQeWI5zcMFQ"
       }
     }
   ]
