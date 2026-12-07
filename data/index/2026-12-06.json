@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "sport_date": "2026-12-06",
+  "timezone": "America/Argentina/Mendoza",
+  "day_cutoff": "06:00",
+  "generated_at": "2026-12-07T05:50:18.465-03:00",
+  "journeys": [
+    {
+      "journey_id": "DV-FUT-C01-20261206",
+      "court_number": 1,
+      "publication_status": "pending",
+      "published_at": null,
+      "active": null
+    }
+  ]
+}
