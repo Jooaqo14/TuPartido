@@ -3,12 +3,12 @@
   "sport_date": "2026-12-22",
   "timezone": "America/Argentina/Mendoza",
   "day_cutoff": "06:00",
-  "generated_at": "2026-12-24T17:13:15.990-03:00",
+  "generated_at": "2026-12-24T18:07:09.063-03:00",
   "journeys": [
     {
       "journey_id": "DV-FUT-C01-20261222",
       "court_number": 1,
-      "publication_status": "processing",
+      "publication_status": "pending",
       "published_at": null,
       "active": null
     },
